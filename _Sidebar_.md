@@ -1,4 +1,4 @@
 # Home
 # Ckan
-> ## Cli
+* Cli
 > > ### search-index
