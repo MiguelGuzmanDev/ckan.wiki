@@ -1,5 +1,9 @@
-# search-index: Rebuild search index
+# search-index
 
+## Rebuild search index
+
+ > Troubleshooting
+  
 En un esquema de balanceo de carga de Ckan con 2 nodos, se presentaron problemas al actualizar de la versión 2.10.0 > 2.10.1 (versión de parche), ya que una instancia me mostraba 15 conjuntos de datos y otra 5, por lo que intente reindexar:
 
 
