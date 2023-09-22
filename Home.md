@@ -9,6 +9,7 @@ Bienvenidos a la Wiki de Ckan!
 ## Troubleshooting
 
 - [Rebuild search index](https://github.com/MiguelGuzmanDev/ckan/wiki/search-index)
+- [Tunning Ckan somaxconn](https://github.com/MiguelGuzmanDev/ckan/wiki/tunning-ckan-somaxconn)
 
 ## Documentación 
 

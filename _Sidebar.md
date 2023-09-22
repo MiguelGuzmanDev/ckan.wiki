@@ -1,4 +1,6 @@
 # Home
-- Ckan
-- Cli
+- [Ckan](https://github.com/MiguelGuzmanDev/ckan/wiki) 
+- [Cli](https://github.com/MiguelGuzmanDev/ckan/wiki) 
     - [Search-index](https://github.com/MiguelGuzmanDev/ckan/wiki/search-index)
+- [Sysadmin]
+    - [Troubleshooting ckan somaxconn](https://github.com/MiguelGuzmanDev/ckan/wiki/tunning-ckan-somaxconn)

@@ -8,7 +8,7 @@
 
 2.10
 
-## Describe the bug1w
+## Describe the bug
 En los logs de Ckan se encuentra el error:
 
 ```bash
@@ -22,6 +22,8 @@ Cargar el Ckan sitio web en el navegador, no carga
 Que el sitio Ckan cargue via web
 
 ### Additional details
+
+N/A
 
 ### Solutión
 
