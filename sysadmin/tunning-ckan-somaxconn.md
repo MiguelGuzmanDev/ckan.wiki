@@ -47,6 +47,12 @@ El error "uWSGI listen queue of socket" suele ocurrir debido a la configuración
 
 Para solucionar este error, es necesario aumentar el valor de `somaxconn`. Aquí están los pasos para hacerlo:
 
+validar parámetro actual:
+
+```bash
+sysctl net.core.somaxconn
+```
+
 1. Edite `/etc/sysctl.conf`
 
 Abra el archivo `/etc/sysctl.conf` en su servidor usando su editor de texto preferido:
